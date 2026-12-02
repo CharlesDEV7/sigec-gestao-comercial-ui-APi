@@ -1,0 +1,22 @@
+/* Estilos base globais do SIGEC.
+   Este arquivo era referenciado em index.html (<link rel="stylesheet" href="/index.css">)
+   mas não existia no projeto, causando um 404 silencioso em toda carga de página. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100%;
+}
